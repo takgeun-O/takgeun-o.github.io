@@ -525,6 +525,8 @@ button:focus {
 }
 
 .project-list {
+  display: grid;
+  gap: 2rem;
   margin-top: 3rem;
 }
 

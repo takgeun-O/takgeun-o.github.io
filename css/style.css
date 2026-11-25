@@ -678,6 +678,12 @@ button:focus {
   color: var(--color-accent);
 }
 
+.project-card__demo-note {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
 /* Certifications */
 #qualifications {
   background-color: var(--color-white);

@@ -1019,4 +1019,19 @@ button:focus {
     bottom: 1.5rem;
     right: 1.5rem;
   }
+
+  .project-card__details--stacked > div {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  .project-card__details--stacked ul {
+    list-style: disc outside;
+    padding-inline-start: 1.25rem;
+    line-height: 1.6;
+  }
+
+  .project-card__details--stacked li + li {
+    margin-top: 0.25rem;
+  }
 }

@@ -355,6 +355,27 @@
                       </ul>
                     </dd>
                   </div>
+
+                  <div>
+                    <dt>문제 해결 경험</dt>
+                    <dd class="project-case">
+                      <strong class="project-case__title">
+                        숨김 글 한 건으로 ‘내 게시글’ 목록 전체가 보이지 않던
+                        현상
+                      </strong>
+                      <p>
+                        <b class="project-case__cause">원인</b>
+                        API는 공개글과 숨김글을 모두 반환했지만, 프론트단에서는
+                        모든 글에 공개 글 검증 규칙이 적용됨으로써 숨김글의
+                        제목이 null이면 목록 전체를 오류로 일괄 처리
+                      </p>
+                      <p>
+                        <b class="project-case__solution">해결</b>
+                        공개 글과 숨김 글을 각각의 API 명세에 맞게 검증하도록
+                        수정
+                      </p>
+                    </dd>
+                  </div>
                 </dl>
 
                 <div class="project-card__links">
@@ -462,14 +483,14 @@
                   </div>
 
                   <div>
-                    <dt>Architecture</dt>
+                    <dt>Backend</dt>
                     <dd>
                       <ul>
                         <li>
                           Thymeleaf 화면과 REST API가 주문 서비스 로직을 공유
                         </li>
                         <li>
-                          Repository 인터페이스와 MyBatis Mapper로 데이터 접근
+                          Repository 인터페이스 + MyBatis Mapper로 데이터 접근
                           분리
                         </li>
                         <li>
@@ -479,6 +500,27 @@
                           요청 키로 중복 주문을 방지하고, 주문 취소 시 재고 복구
                         </li>
                       </ul>
+                    </dd>
+                  </div>
+
+                  <div>
+                    <dt>문제 해결 경험</dt>
+                    <dd class="project-case">
+                      <strong class="project-case__title">
+                        비로그인 사용자의 상품 상세 조회 중 발생한 세션 생성
+                        오류
+                      </strong>
+                      <p>
+                        <b class="project-case__cause">원인</b>
+                        상품 상세 HTML의 일부가 이미 전송된 뒤, 장바구니 폼의
+                        CSRF 토큰을 준비하는 과정에서 새 세션을 생성하려해서
+                        오류 발생
+                      </p>
+                      <p>
+                        <b class="project-case__solution">해결</b>
+                        컨트롤러에서 화면을 렌더링하기 전에 CSRF 토큰을 먼저
+                        읽어, 응답 전송 전에 세션이 생성되도록 수정
+                      </p>
                     </dd>
                   </div>
                 </dl>

@@ -645,6 +645,38 @@ button:focus {
   word-break: keep-all;
 }
 
+/* 프로젝트 카드의 문제 해결 경험 */
+.project-case__title {
+  display: block;
+  margin-bottom: 0.65rem;
+  color: var(--color-white);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.project-case > p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.project-case > p + p {
+  margin-top: 0.4rem;
+}
+
+.project-case > p > b {
+  margin-right: 0.35rem;
+}
+
+.project-case__cause {
+  color: #ffb48a;
+}
+
+.project-case__solution {
+  color: #82e3bc;
+}
+
 /* 링크 버튼 */
 .project-card__links {
   display: flex;

@@ -406,6 +406,11 @@ button:focus {
   font-weight: 600;
 }
 
+.timeline__language {
+  display: block;
+  text-align: center;
+}
+
 /* Skills */
 .skills__introduction {
   margin-bottom: 2rem;

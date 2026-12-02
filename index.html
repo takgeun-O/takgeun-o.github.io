@@ -30,6 +30,8 @@
     ></script>
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/iyum-carousel.css" />
+    <script src="src/iyum-carousel.js" defer></script>
     <!-- JavaScript -->
     <script type="module" src="src/main.js" defer></script>
     <script type="module" src="src/active_menu.js" defer></script>
@@ -297,16 +299,238 @@
 
           <div class="project-list">
             <article class="project-card">
-              <div class="project-card__visual">
-                <figure class="project-preview">
-                  <img
-                    src="images/projects/iyum-community.png"
-                    alt="IYUM 커뮤니티 게시글 목록 화면"
-                    class="project-preview__image"
-                    loading="lazy"
-                  />
-                  <figcaption>커뮤니티 게시글 조회 화면</figcaption>
-                </figure>
+              <div class="project-card__visual iyum-visual">
+                <section
+                  class="iyum-gallery"
+                  aria-label="IYUM 핵심 기능 화면"
+                  aria-roledescription="캐러셀"
+                  tabindex="0"
+                >
+                  <div class="iyum-gallery__heading">
+                    <span>회원가입부터 신고 처리까지</span
+                    ><span data-counter>01 / 07</span>
+                  </div>
+                  <div class="iyum-fan">
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="0"
+                      aria-label="회원가입 화면 선택"
+                      aria-pressed="true"
+                    >
+                      <img
+                        src="images/projects/iyum/signup.png"
+                        alt="회원정보 입력 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>회원가입</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="1"
+                      aria-label="이메일 인증 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/iyum/verification.png"
+                        alt="이메일 인증 완료 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>이메일 인증</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="2"
+                      aria-label="로그인 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/iyum/login.png"
+                        alt="IYUM 로그인 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>로그인</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="3"
+                      aria-label="커뮤니티 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/iyum-community.png"
+                        alt="커뮤니티 게시글 목록 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>커뮤니티</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="4"
+                      aria-label="댓글·대댓글 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/iyum/comments.jpg"
+                        alt="댓글과 좋아요가 표시된 커뮤니티 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>댓글·대댓글</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="5"
+                      aria-label="게시글 관리 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/iyum/posts-current.jpg"
+                        alt="게시글 관리 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>게시글 관리</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="6"
+                      aria-label="신고 처리 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/iyum/reports-current.jpg"
+                        alt="신고 목록과 처리 사유 입력 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>신고 처리</span>
+                    </button>
+                  </div>
+                  <div
+                    class="iyum-gallery__copy"
+                    aria-live="polite"
+                    aria-atomic="true"
+                  >
+                    <span class="iyum-gallery__kind" data-kind
+                      >검증용 화면</span
+                    >
+                    <h4 data-title>이메일로 시작하는 회원가입</h4>
+                    <p data-description>
+                      약관 동의와 회원정보 입력을 거쳐 이메일 인증으로 이어지는
+                      가입 흐름입니다.
+                    </p>
+                  </div>
+                  <div class="iyum-gallery__controls">
+                    <button type="button" data-prev aria-label="이전 기능 화면">
+                      이전</button
+                    ><button type="button" data-expand>화면 크게 보기</button
+                    ><button
+                      type="button"
+                      data-next
+                      aria-label="다음 기능 화면"
+                    >
+                      다음
+                    </button>
+                  </div>
+                  <div
+                    class="iyum-gallery__selectors"
+                    role="group"
+                    aria-label="기능 선택"
+                  >
+                    <button type="button" data-select="0" aria-pressed="true">
+                      회원가입
+                    </button>
+                    <button type="button" data-select="1" aria-pressed="false">
+                      이메일 인증
+                    </button>
+                    <button type="button" data-select="2" aria-pressed="false">
+                      로그인
+                    </button>
+                    <button type="button" data-select="3" aria-pressed="false">
+                      커뮤니티
+                    </button>
+                    <button type="button" data-select="4" aria-pressed="false">
+                      댓글·대댓글
+                    </button>
+                    <button type="button" data-select="5" aria-pressed="false">
+                      게시글 관리
+                    </button>
+                    <button type="button" data-select="6" aria-pressed="false">
+                      신고 처리
+                    </button>
+                  </div>
+                  <p class="iyum-gallery__hint">
+                    카드를 선택하거나 좌우로 넘겨 보세요.
+                  </p>
+                  <noscript
+                    ><p>
+                      <a href="images/projects/iyum/signup.png">회원가입</a>
+                    </p>
+                    <p>
+                      <a href="images/projects/iyum/verification.png"
+                        >이메일 인증</a
+                      >
+                    </p>
+                    <p><a href="images/projects/iyum/login.png">로그인</a></p>
+                    <p>
+                      <a href="images/projects/iyum-community.png">커뮤니티</a>
+                    </p>
+                    <p>
+                      <a href="images/projects/iyum/comments.jpg"
+                        >댓글·대댓글</a
+                      >
+                    </p>
+                    <p>
+                      <a href="images/projects/iyum/posts-current.jpg"
+                        >게시글 관리</a
+                      >
+                    </p>
+                    <p>
+                      <a href="images/projects/iyum/reports-current.jpg"
+                        >신고 처리</a
+                      >
+                    </p></noscript
+                  >
+                </section>
+                <dialog
+                  class="iyum-lightbox"
+                  aria-labelledby="iyum-lightbox-title"
+                >
+                  <div class="iyum-lightbox__bar">
+                    <h4
+                      id="iyum-lightbox-title"
+                      aria-live="polite"
+                      aria-atomic="true"
+                    ></h4>
+                    <button type="button" data-close autofocus>닫기</button>
+                  </div>
+                  <div
+                    class="iyum-lightbox__controls"
+                    role="group"
+                    aria-label="확대 화면 이동"
+                  >
+                    <button
+                      type="button"
+                      data-lightbox-prev
+                      aria-label="이전 기능 화면"
+                    >
+                      이전</button
+                    ><span data-lightbox-counter></span
+                    ><button
+                      type="button"
+                      data-lightbox-next
+                      aria-label="다음 기능 화면"
+                    >
+                      다음
+                    </button>
+                  </div>
+                  <img alt="" draggable="false" />
+                  <p data-lightbox-note></p>
+                </dialog>
               </div>
 
               <div class="project-card__content">
@@ -405,23 +629,278 @@
                     </dd>
                   </div>
                 </dl>
+                <div class="project-card__links">
+                  <a
+                    href="attachments/iyum-portfolio.pptx"
+                    download="IYUM_포트폴리오_오탁근.pptx"
+                    class="project-card__link"
+                    aria-label="IYUM 포트폴리오 PPTX 다운로드, 3.0MB"
+                    >포트폴리오 다운로드 · PPTX (3.0MB)</a
+                  >
+                </div>
               </div>
             </article>
 
             <article class="project-card">
-              <!-- <div class="project-card__visual">
-                <img
-                  src="images/projects/shopping-mall.webp"
-                  alt="쇼핑몰 프로젝트 화면"
-                  class="project-card__image"
-                />
-              </div> -->
-              <div class="project-card__visual">
-                <div class="project-card__placeholder">
-                  <i class="fa-solid fa-cart-shopping"></i>
-                  <strong>Shopping Mall Service</strong>
-                  <span>Spring Boot Backend Project</span>
-                </div>
+              <div class="project-card__visual iyum-visual">
+                <section
+                  class="iyum-gallery"
+                  aria-label="쇼핑몰 구매 흐름 화면"
+                  aria-roledescription="캐러셀"
+                  tabindex="0"
+                >
+                  <div class="iyum-gallery__heading">
+                    <span>홈에서 결제완료까지</span
+                    ><span data-counter>01 / 08</span>
+                  </div>
+                  <div class="iyum-fan">
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="0"
+                      aria-label="홈 화면 선택"
+                      aria-pressed="true"
+                    >
+                      <img
+                        src="images/projects/shoppingmall/home.jpg"
+                        alt="쇼핑몰 홈 실제 실행 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>홈</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="1"
+                      aria-label="상품 목록 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/shoppingmall/products.jpg"
+                        alt="쇼핑몰 상품 목록 실제 실행 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>상품 목록</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="2"
+                      aria-label="상품 상세 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/shoppingmall/detail.jpg"
+                        alt="쇼핑몰 상품 상세 실제 실행 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>상품 상세</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="3"
+                      aria-label="장바구니 담기 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/shoppingmall/add-to-cart.jpg"
+                        alt="쇼핑몰 장바구니 담기 실제 실행 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>장바구니 담기</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="4"
+                      aria-label="장바구니 화면 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/shoppingmall/cart.jpg"
+                        alt="쇼핑몰 장바구니 화면 실제 실행 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>장바구니 화면</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="5"
+                      aria-label="로그인 화면 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/shoppingmall/login.jpg"
+                        alt="쇼핑몰 로그인 화면 실제 실행 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>로그인 화면</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="6"
+                      aria-label="배송지 입력 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/shoppingmall/shipping.jpg"
+                        alt="쇼핑몰 배송지 입력 실제 실행 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>배송지 입력</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="iyum-fan__card"
+                      data-slide="7"
+                      aria-label="결제완료 화면 화면 선택"
+                      aria-pressed="false"
+                    >
+                      <img
+                        src="images/projects/shoppingmall/complete.jpg"
+                        alt="쇼핑몰 결제완료 화면 실제 실행 화면"
+                        loading="lazy"
+                        draggable="false"
+                      /><span>결제완료 화면</span>
+                    </button>
+                  </div>
+                  <div
+                    class="iyum-gallery__copy"
+                    aria-live="polite"
+                    aria-atomic="true"
+                  >
+                    <span class="iyum-gallery__kind" data-kind
+                      >실제 실행 화면</span
+                    >
+                    <h4 data-title>쇼핑의 시작, 홈</h4>
+                    <p data-description>
+                      추천 상품과 카테고리를 통해 쇼핑을 시작합니다.
+                    </p>
+                  </div>
+                  <div class="iyum-gallery__controls">
+                    <button type="button" data-prev aria-label="이전 기능 화면">
+                      이전</button
+                    ><button type="button" data-expand>화면 크게 보기</button
+                    ><button
+                      type="button"
+                      data-next
+                      aria-label="다음 기능 화면"
+                    >
+                      다음
+                    </button>
+                  </div>
+                  <div
+                    class="iyum-gallery__selectors"
+                    role="group"
+                    aria-label="기능 선택"
+                  >
+                    <button type="button" data-select="0" aria-pressed="true">
+                      홈
+                    </button>
+                    <button type="button" data-select="1" aria-pressed="false">
+                      상품 목록
+                    </button>
+                    <button type="button" data-select="2" aria-pressed="false">
+                      상품 상세
+                    </button>
+                    <button type="button" data-select="3" aria-pressed="false">
+                      장바구니 담기
+                    </button>
+                    <button type="button" data-select="4" aria-pressed="false">
+                      장바구니 화면
+                    </button>
+                    <button type="button" data-select="5" aria-pressed="false">
+                      로그인 화면
+                    </button>
+                    <button type="button" data-select="6" aria-pressed="false">
+                      배송지 입력
+                    </button>
+                    <button type="button" data-select="7" aria-pressed="false">
+                      결제완료 화면
+                    </button>
+                  </div>
+                  <p class="iyum-gallery__hint">
+                    카드를 선택하거나 좌우로 넘겨 보세요.
+                  </p>
+                  <noscript
+                    ><p>
+                      <a href="images/projects/shoppingmall/home.jpg">홈</a>
+                    </p>
+                    <p>
+                      <a href="images/projects/shoppingmall/products.jpg"
+                        >상품 목록</a
+                      >
+                    </p>
+                    <p>
+                      <a href="images/projects/shoppingmall/detail.jpg"
+                        >상품 상세</a
+                      >
+                    </p>
+                    <p>
+                      <a href="images/projects/shoppingmall/add-to-cart.jpg"
+                        >장바구니 담기</a
+                      >
+                    </p>
+                    <p>
+                      <a href="images/projects/shoppingmall/cart.jpg"
+                        >장바구니 화면</a
+                      >
+                    </p>
+                    <p>
+                      <a href="images/projects/shoppingmall/login.jpg"
+                        >로그인 화면</a
+                      >
+                    </p>
+                    <p>
+                      <a href="images/projects/shoppingmall/shipping.jpg"
+                        >배송지 입력</a
+                      >
+                    </p>
+                    <p>
+                      <a href="images/projects/shoppingmall/complete.jpg"
+                        >결제완료 화면</a
+                      >
+                    </p></noscript
+                  >
+                </section>
+                <dialog
+                  class="iyum-lightbox"
+                  aria-labelledby="shop-lightbox-title"
+                >
+                  <div class="iyum-lightbox__bar">
+                    <h4
+                      id="shop-lightbox-title"
+                      aria-live="polite"
+                      aria-atomic="true"
+                    ></h4>
+                    <button type="button" data-close autofocus>닫기</button>
+                  </div>
+                  <div
+                    class="iyum-lightbox__controls"
+                    role="group"
+                    aria-label="확대 화면 이동"
+                  >
+                    <button
+                      type="button"
+                      data-lightbox-prev
+                      aria-label="이전 기능 화면"
+                    >
+                      이전</button
+                    ><span data-lightbox-counter></span
+                    ><button
+                      type="button"
+                      data-lightbox-next
+                      aria-label="다음 기능 화면"
+                    >
+                      다음
+                    </button>
+                  </div>
+                  <img alt="" draggable="false" />
+                  <p data-lightbox-note></p>
+                </dialog>
               </div>
 
               <div class="project-card__content">
@@ -528,6 +1007,13 @@
                 </dl>
 
                 <div class="project-card__links">
+                  <a
+                    href="attachments/shoppingmall-portfolio.pptx"
+                    download="ShoppingMall_포트폴리오_오탁근.pptx"
+                    class="project-card__link"
+                    aria-label="쇼핑몰 포트폴리오 PPTX 다운로드, 6.1MB"
+                    >포트폴리오 다운로드 · PPTX (6.1MB)</a
+                  >
                   <a
                     href="https://takgeun-shop.duckdns.org/products"
                     target="_blank"

@@ -1,0 +1,39 @@
+/* Scoped to the IYUM gallery; no dependencies. */
+.iyum-visual { display:block; padding:2rem 1.5rem; }
+.iyum-gallery { width:100%; max-width:38rem; margin:auto; position:sticky; top:7rem; color:#f4f7fa; outline-offset:6px; }
+.iyum-gallery__heading { display:flex; justify-content:space-between; align-items:center; color:#74e3e8; font-size:.875rem; letter-spacing:.12em; font-weight:700; }
+.iyum-gallery__heading [data-counter] { color:#aeb8c9; font-variant-numeric:tabular-nums; letter-spacing:.03em; }
+.iyum-fan { position:relative; isolation:isolate; height:clamp(250px,30vw,350px); margin:2.5rem 0 1.5rem; touch-action:pan-y; }
+.iyum-fan__card { position:absolute; left:9%; top:6%; width:82%; height:86%; padding:0; overflow:hidden; border:1px solid #526478; border-radius:14px; background:#f5f9fc; color:#112a47; cursor:pointer; transform-origin:50% 115%; transform:translateX(var(--x,0%)) translateY(var(--y,0px)) rotate(var(--angle,0deg)) scale(var(--scale,1)); opacity:var(--opacity,1); z-index:var(--z,1); box-shadow:0 14px 35px #0006; transition:transform 550ms cubic-bezier(.22,.8,.25,1),opacity 350ms,border-color 200ms; text-align:left; }
+.iyum-fan__card img { display:block; width:100%; height:calc(100% - 38px); object-fit:cover; object-position:top; pointer-events:none; }
+.iyum-fan__card span { display:flex; align-items:center; height:38px; padding:0 14px; font-weight:700; font-size:.875rem; background:#eff6fa; }
+.iyum-fan__card[aria-pressed="true"] { border-color:#67e3e8; box-shadow:0 18px 45px #0008,0 0 0 1px #67e3e855; }
+.iyum-fan__card:focus-visible,.iyum-gallery button:focus-visible,.iyum-lightbox button:focus-visible { outline:3px solid #03e8f9; outline-offset:4px; }
+.iyum-gallery__copy { min-height:155px; }
+.iyum-gallery__kind { font-size:.75rem; color:#92abbc; }
+.iyum-gallery__copy h4 { margin:.5rem 0 .65rem; font-size:1.35rem; line-height:1.45; }
+.iyum-gallery__copy p { margin:0; color:#b8c5d4; font-size:1rem; line-height:1.8; word-break:keep-all; }
+.iyum-gallery__controls { display:flex; gap:.5rem; margin:1.2rem 0; }
+.iyum-gallery__controls button,.iyum-lightbox button { min-height:44px; padding:.55rem 1rem; border:1px solid #3b5368; border-radius:8px; background:#142333; color:#e0edf3; font:inherit; font-size:.875rem; cursor:pointer; }
+.iyum-gallery__controls [data-expand] { flex:1; color:#7de7eb; }
+.iyum-gallery__selectors { display:flex; flex-wrap:wrap; gap:.5rem; }
+.iyum-gallery__selectors button { min-height:44px; padding:.5rem .7rem; border:1px solid #314050; border-radius:999px; background:transparent; color:#b5c4d3; font:inherit; font-size:.875rem; cursor:pointer; }
+.iyum-gallery__selectors button[aria-pressed="true"] { color:#08222a; background:#7de7eb; border-color:#7de7eb; font-weight:700; }
+.iyum-gallery__hint { margin:1rem 0 0; color:#889aaf; font-size:.875rem; }
+.iyum-lightbox { width:min(1200px,94vw); max-height:92dvh; margin:auto; padding:1rem; border:1px solid #3b5368; border-radius:16px; background:#0d1724; color:#eef5fa; }
+.iyum-lightbox::backdrop { background:#020812d9; backdrop-filter:blur(8px); }
+.iyum-lightbox__bar { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1rem; }
+.iyum-lightbox h4 { margin:0; font-size:1rem; }
+.iyum-lightbox img { display:block; width:100%; height:auto; border-radius:8px; }
+.iyum-lightbox p { font-size:.875rem; margin:1rem 0 0; color:#aeb8c9; }
+@media(hover:hover) { .iyum-gallery__controls button:hover { background:#20374b; } .iyum-fan:hover .iyum-fan__card:not([aria-pressed="true"]) { transform:translateX(var(--fan-x)) translateY(12px) rotate(var(--fan-angle)) scale(.91); } }
+@media(max-width:768px) { .iyum-visual { padding:1.5rem 1rem 2rem; } .iyum-gallery { position:static; } .iyum-fan { height:clamp(230px,62vw,380px); margin-top:1.75rem; } .iyum-gallery__copy { min-height:145px; } }
+@media(prefers-reduced-motion:reduce) { .iyum-fan__card { transition:none; } }
+
+.iyum-lightbox__controls { position:sticky; top:0; z-index:1; display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.5rem 0 1rem; background:#0d1724; }
+.iyum-lightbox__controls span { color:#b8c5d4; font-size:.875rem; font-variant-numeric:tabular-nums; }
+.iyum-lightbox__controls button:hover { background:#20374b; }
+.iyum-lightbox img { touch-action:pan-y pinch-zoom; }
+
+.iyum-gallery__heading { gap:1rem; letter-spacing:0; line-height:1.5; }
+.iyum-gallery__heading [data-counter] { flex-shrink:0; }
